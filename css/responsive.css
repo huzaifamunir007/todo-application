@@ -1,0 +1,16 @@
+/* Tablet */
+@media (max-width: 800px) {
+  .task-form { flex-wrap: wrap; }
+  .title-field { flex-basis: 100%; }
+  .field { flex: 1; }
+  .add { flex: 1; }
+}
+
+/* Mobile */
+@media (max-width: 600px) {
+  .task-form { flex-direction: column; align-items: stretch; }
+  .title-field { flex-basis: auto; }
+  .field, .add { flex: none; }
+  .task { flex-wrap: wrap; }
+  .task-actions { width: 100%; justify-content: flex-end; }
+}
